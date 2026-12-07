@@ -1,0 +1,1 @@
+Permission is granted to use, copy, modify, and distribute the original sample code and fictional sample data in this package, including for commercial purposes. Preserve this notice when redistributing the package. The package is provided AS IS, without warranty or a commitment to maintenance. No third-party rights or trademarks are granted.
