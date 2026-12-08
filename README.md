@@ -20,4 +20,8 @@ If using repository Issues after publication, describe the task, expected behavi
 
 ## Status
 
-Locally tested prototype. Not yet published, no verified downloads, users or sales. Publication will not itself establish demand. See the Chinese usage guide for additional details.
+Published free sample. Public download and execution were verified on 2026-12-07; this was a self-test, not evidence of independent users or sales. Publication does not itself establish demand. See the Chinese usage guide for additional details.
+
+## Get the sample
+
+Open **Code → Download ZIP** on this repository, extract it, and run the command above inside the extracted folder. The complete Chinese guide is [使用说明.md](使用说明.md). For feedback, [open an issue](../../issues/new) using fictional sample data only.
